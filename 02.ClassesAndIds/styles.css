@@ -1,0 +1,21 @@
+/*when selectors have the same category, the last one prevails*/
+
+/*By hierarchy order, the selector priorities 
+are the following from least to most powerful:
+1-Tags
+2-Classes
+3-Identifiers or id 
+4-Inline styles 
+5- the famous !importants
+*/
+
+
+h1{
+    color:green;
+}
+.titulo{
+    color:red;
+}
+#frase{
+     color:blue !important;
+}

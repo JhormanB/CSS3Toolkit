@@ -1,0 +1,5 @@
+div{
+    width:var(--boxWidth);
+    height: var(--boxHeight);
+    background-color: var(--boxColor);
+}

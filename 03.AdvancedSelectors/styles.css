@@ -1,0 +1,39 @@
+/*ADVANCED SELECTORS*/
+
+/* *{
+   color:blue;
+   margin:30px;
+   font-size: 30px;
+} */
+
+
+/* h1,h2,p{
+    color:blue;
+} */
+
+/* header h1{
+    color:green;
+} */
+
+/*Child selectors*/
+
+
+/* p>span{
+    color:pink;
+} */
+
+
+/*Adjacent selector*/
+
+h1 + h2 {color:indigo;}
+
+
+/*Sibling selectors*/
+
+h1~h2{color:tomato;}
+
+/*Attribute selectors*/
+
+input[type="email"]{
+    background-color: green;
+}
